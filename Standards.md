@@ -9,3 +9,6 @@ COMMIT CONVENTIONS:
 fix:, docs:, feat:, etc.
 
 E.g. fix: added a button
+
+## PR Standards:
+When sending a pull request you need to have the issue number within the PR. You MUST put the issue request number within the PR description, otherwise the YAML file will reject the PR.
