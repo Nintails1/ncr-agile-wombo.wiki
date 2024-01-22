@@ -12,3 +12,6 @@ E.g. fix: added a button
 
 ## PR Standards:
 When sending a pull request you need to have the issue number within the PR. You MUST put the issue request number within the PR description, otherwise the YAML file will reject the PR.
+
+## Issue Standards:
+When creating issues we can use the "Issue Template" then we want to add a step-by-step guide. We then link any relevant issues that relate to issue/user story.
