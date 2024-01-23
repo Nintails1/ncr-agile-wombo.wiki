@@ -12,12 +12,12 @@ Structure:
 [optional body]
 [optional footer]
 
-For example:\
-COMMIT CONVENTIONS:
-fix:, docs:, feat:, etc.
-```
+* type references the what kind of commit is being performed. All references are - fix:, docs:, feat:, chore:, docs:, style:, refactor:, perf:, test:, improvement: 
+* optional scope refers the area of project which is being developed. e.g. feat(lang): added polish language
+* description refers to a short description of the committ
 
-E.g. fix: added a button
+E.g. feat(api): added ATMs to map.
+```
 
 ## PR Standards:
 When sending a pull request you need to have the issue number within the PR. You MUST put the issue request number within the PR description, otherwise the YAML file will reject the PR.
