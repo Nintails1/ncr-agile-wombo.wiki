@@ -6,9 +6,15 @@ For documentation changes, use the DOC/xxx prefix, these aren't automatically ch
 ## Commit Standards:
 We are going to be following, the conventional commits (https://www.conventionalcommits.org/en/v1.0.0-beta.2/), check the link for a full summary.
 
+'''
+<type>[optional scope]: <description>
+[optional body]
+[optional footer]
+
 For example:\
 COMMIT CONVENTIONS:
 fix:, docs:, feat:, etc.
+'''
 
 E.g. fix: added a button
 
