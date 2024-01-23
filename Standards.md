@@ -29,5 +29,5 @@ When creating an new issue you need to:
 1. Use the issue template and fill out its description.
 2. Assign the correct pairs to the issue.
 3. Label the issue with the correct tags (e.g. front-end, back-end, Dev-Ops, etc)
-4. Assign the task to the product backlog.
+4. Assign the task to the sprint backlog.
 5. Assign the correct milestone to the issue.
