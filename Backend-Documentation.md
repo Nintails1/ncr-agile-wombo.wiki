@@ -1,4 +1,7 @@
 ### Running the Node Server on your local machine:
+Prerequisites:
+* Have Node.js and npm installed.
+* Have firewall access on your PC so that you can allow the DB connection.
 
 1. Clone the repo. 
 2. Navigate to the /BE folder within your terminal or open a terminal in VSCode.
