@@ -1,5 +1,5 @@
-# ### Running the Node Server
+### Running the Node Server on your local machine:
 
-To run the server, navigate to the root folder of the project, and type:
-
-node server.js
+1. Navigate to the /BE folder within your terminal or open a terminal in VSCode.
+2. If first time running, use `npm install`.
+3. Run the server using: `node server.js`
