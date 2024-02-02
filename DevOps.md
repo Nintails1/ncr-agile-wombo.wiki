@@ -21,7 +21,7 @@ We've templated interactions to standardise them.
 The repo also has a series of local features to make sure there are fewer remote conflicts.
 ## Testing
 We use both [Jestjs](https://jestjs.io/) and [supertest](https://www.npmjs.com/package/supertest) to test our back-end microservice.
-This can be run with `npm run test` in the BE directory.
+`npm run test`
 ## Linting
 Each microservice has [eslint](https://eslint.org/) in order to standardise code conventions and techniques.
-It can be run with `npm run lint` in any directory.
+`npm run lint`
