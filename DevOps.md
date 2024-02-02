@@ -25,3 +25,6 @@ We use both [Jestjs](https://jestjs.io/) and [supertest](https://www.npmjs.com/p
 ## Linting
 Each microservice has [eslint](https://eslint.org/) in order to standardise code conventions and techniques.
 `npm run lint`
+## Hooks
+We use [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) to run tests and linter locally on every code push.
+We also check if commit messages follow [conventions](https://www.conventionalcommits.org/en/v1.0.0/) by using [husky](https://typicode.github.io/husky/) to check each commit.
